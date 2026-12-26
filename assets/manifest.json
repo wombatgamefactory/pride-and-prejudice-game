@@ -1,0 +1,600 @@
+{
+ "version": 1,
+ "total_bytes": 2449926,
+ "assets": [
+  {
+   "id": "face-handsome-1",
+   "file": "cards/face-handsome-1.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 38526,
+   "status": "real",
+   "what": "Face of 1 of Handsome"
+  },
+  {
+   "id": "face-handsome-2",
+   "file": "cards/face-handsome-2.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 39440,
+   "status": "real",
+   "what": "Face of 2 of Handsome"
+  },
+  {
+   "id": "face-handsome-3",
+   "file": "cards/face-handsome-3.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 39784,
+   "status": "real",
+   "what": "Face of 3 of Handsome"
+  },
+  {
+   "id": "face-handsome-4",
+   "file": "cards/face-handsome-4.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 39264,
+   "status": "real",
+   "what": "Face of 4 of Handsome"
+  },
+  {
+   "id": "face-handsome-5",
+   "file": "cards/face-handsome-5.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 39554,
+   "status": "real",
+   "what": "Face of 5 of Handsome"
+  },
+  {
+   "id": "face-handsome-6",
+   "file": "cards/face-handsome-6.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 40042,
+   "status": "real",
+   "what": "Face of 6 of Handsome"
+  },
+  {
+   "id": "face-handsome-7",
+   "file": "cards/face-handsome-7.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 39132,
+   "status": "real",
+   "what": "Face of 7 of Handsome"
+  },
+  {
+   "id": "face-handsome-8",
+   "file": "cards/face-handsome-8.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 39414,
+   "status": "real",
+   "what": "Face of 8 of Handsome"
+  },
+  {
+   "id": "face-honest-1",
+   "file": "cards/face-honest-1.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 36874,
+   "status": "real",
+   "what": "Face of 1 of Honest"
+  },
+  {
+   "id": "face-honest-2",
+   "file": "cards/face-honest-2.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 38390,
+   "status": "real",
+   "what": "Face of 2 of Honest"
+  },
+  {
+   "id": "face-honest-3",
+   "file": "cards/face-honest-3.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 38570,
+   "status": "real",
+   "what": "Face of 3 of Honest"
+  },
+  {
+   "id": "face-honest-4",
+   "file": "cards/face-honest-4.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 38090,
+   "status": "real",
+   "what": "Face of 4 of Honest"
+  },
+  {
+   "id": "face-honest-5",
+   "file": "cards/face-honest-5.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 38562,
+   "status": "real",
+   "what": "Face of 5 of Honest"
+  },
+  {
+   "id": "face-honest-6",
+   "file": "cards/face-honest-6.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 38876,
+   "status": "real",
+   "what": "Face of 6 of Honest"
+  },
+  {
+   "id": "face-honest-7",
+   "file": "cards/face-honest-7.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 37882,
+   "status": "real",
+   "what": "Face of 7 of Honest"
+  },
+  {
+   "id": "face-honest-8",
+   "file": "cards/face-honest-8.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 38710,
+   "status": "real",
+   "what": "Face of 8 of Honest"
+  },
+  {
+   "id": "face-devoted-1",
+   "file": "cards/face-devoted-1.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 42872,
+   "status": "real",
+   "what": "Face of 1 of Devoted"
+  },
+  {
+   "id": "face-devoted-2",
+   "file": "cards/face-devoted-2.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 43730,
+   "status": "real",
+   "what": "Face of 2 of Devoted"
+  },
+  {
+   "id": "face-devoted-3",
+   "file": "cards/face-devoted-3.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 43958,
+   "status": "real",
+   "what": "Face of 3 of Devoted"
+  },
+  {
+   "id": "face-devoted-4",
+   "file": "cards/face-devoted-4.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 43404,
+   "status": "real",
+   "what": "Face of 4 of Devoted"
+  },
+  {
+   "id": "face-devoted-5",
+   "file": "cards/face-devoted-5.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 44036,
+   "status": "real",
+   "what": "Face of 5 of Devoted"
+  },
+  {
+   "id": "face-devoted-6",
+   "file": "cards/face-devoted-6.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 44394,
+   "status": "real",
+   "what": "Face of 6 of Devoted"
+  },
+  {
+   "id": "face-devoted-7",
+   "file": "cards/face-devoted-7.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 43394,
+   "status": "real",
+   "what": "Face of 7 of Devoted"
+  },
+  {
+   "id": "face-devoted-8",
+   "file": "cards/face-devoted-8.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 44306,
+   "status": "real",
+   "what": "Face of 8 of Devoted"
+  },
+  {
+   "id": "face-cruel-1",
+   "file": "cards/face-cruel-1.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 40788,
+   "status": "real",
+   "what": "Face of 1 of Cruel"
+  },
+  {
+   "id": "face-cruel-2",
+   "file": "cards/face-cruel-2.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 41624,
+   "status": "real",
+   "what": "Face of 2 of Cruel"
+  },
+  {
+   "id": "face-cruel-3",
+   "file": "cards/face-cruel-3.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 41888,
+   "status": "real",
+   "what": "Face of 3 of Cruel"
+  },
+  {
+   "id": "face-cruel-4",
+   "file": "cards/face-cruel-4.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 41160,
+   "status": "real",
+   "what": "Face of 4 of Cruel"
+  },
+  {
+   "id": "face-cruel-5",
+   "file": "cards/face-cruel-5.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 41852,
+   "status": "real",
+   "what": "Face of 5 of Cruel"
+  },
+  {
+   "id": "face-cruel-6",
+   "file": "cards/face-cruel-6.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 42314,
+   "status": "real",
+   "what": "Face of 6 of Cruel"
+  },
+  {
+   "id": "face-cruel-7",
+   "file": "cards/face-cruel-7.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 41062,
+   "status": "real",
+   "what": "Face of 7 of Cruel"
+  },
+  {
+   "id": "face-cruel-8",
+   "file": "cards/face-cruel-8.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 41846,
+   "status": "real",
+   "what": "Face of 8 of Cruel"
+  },
+  {
+   "id": "named-bingley",
+   "file": "cards/named-bingley.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 45258,
+   "status": "real",
+   "what": "Face of Mr Bingley, 6 of Devoted"
+  },
+  {
+   "id": "named-wickham-handsome",
+   "file": "cards/named-wickham-handsome.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 46192,
+   "status": "real",
+   "what": "Face of Mr Wickham, 1 of Handsome"
+  },
+  {
+   "id": "named-denny",
+   "file": "cards/named-denny.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 49712,
+   "status": "real",
+   "what": "Face of Mr Denny, 3 of Handsome"
+  },
+  {
+   "id": "named-darcy-cruel",
+   "file": "cards/named-darcy-cruel.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 40192,
+   "status": "real",
+   "what": "Face of Mr Darcy, 8 of Cruel"
+  },
+  {
+   "id": "named-collins",
+   "file": "cards/named-collins.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 41524,
+   "status": "real",
+   "what": "Face of Mr Collins, 5 of Devoted"
+  },
+  {
+   "id": "named-fitzwilliam",
+   "file": "cards/named-fitzwilliam.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 42910,
+   "status": "real",
+   "what": "Face of Colonel Fitzwilliam, 4 of Honest"
+  },
+  {
+   "id": "named-darcy-honest",
+   "file": "cards/named-darcy-honest.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 38040,
+   "status": "real",
+   "what": "Face of Mr Darcy, 8 of Honest"
+  },
+  {
+   "id": "named-wickham-cruel",
+   "file": "cards/named-wickham-cruel.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 48004,
+   "status": "real",
+   "what": "Face of Mr Wickham, 1 of Cruel"
+  },
+  {
+   "id": "named-stone",
+   "file": "cards/named-stone.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 46648,
+   "status": "real",
+   "what": "Face of Mr Stone, 4 of Cruel"
+  },
+  {
+   "id": "named-gardiner",
+   "file": "cards/named-gardiner.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 43164,
+   "status": "real",
+   "what": "Face of Mr Gardiner, 5 of Honest"
+  },
+  {
+   "id": "named-darcy-devoted",
+   "file": "cards/named-darcy-devoted.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 44038,
+   "status": "real",
+   "what": "Face of Mr Darcy, 8 of Devoted"
+  },
+  {
+   "id": "back-1",
+   "file": "cards/back-1.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 35416,
+   "status": "real",
+   "what": "Card back, number 1"
+  },
+  {
+   "id": "back-2",
+   "file": "cards/back-2.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 36568,
+   "status": "real",
+   "what": "Card back, number 2"
+  },
+  {
+   "id": "back-3",
+   "file": "cards/back-3.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 36742,
+   "status": "real",
+   "what": "Card back, number 3"
+  },
+  {
+   "id": "back-4",
+   "file": "cards/back-4.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 36192,
+   "status": "real",
+   "what": "Card back, number 4"
+  },
+  {
+   "id": "back-5",
+   "file": "cards/back-5.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 36622,
+   "status": "real",
+   "what": "Card back, number 5"
+  },
+  {
+   "id": "back-6",
+   "file": "cards/back-6.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 37552,
+   "status": "real",
+   "what": "Card back, number 6"
+  },
+  {
+   "id": "back-7",
+   "file": "cards/back-7.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 36614,
+   "status": "real",
+   "what": "Card back, number 7"
+  },
+  {
+   "id": "back-8",
+   "file": "cards/back-8.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 37234,
+   "status": "real",
+   "what": "Card back, number 8"
+  },
+  {
+   "id": "jane",
+   "file": "cards/jane.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 23784,
+   "status": "real",
+   "what": "Jane's card"
+  },
+  {
+   "id": "letter-sealed",
+   "file": "cards/letter-sealed.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 29368,
+   "status": "real",
+   "what": "The Letter, sealed: Handsome is trumps"
+  },
+  {
+   "id": "letter-open",
+   "file": "cards/letter-open.webp",
+   "width": 400,
+   "height": 559,
+   "bytes": 28330,
+   "status": "real",
+   "what": "The Letter, open: Honest is trumps"
+  },
+  {
+   "id": "suit-handsome",
+   "file": "suit-handsome.webp",
+   "width": 128,
+   "height": 128,
+   "bytes": 4836,
+   "status": "real",
+   "what": "Suit icon, Handsome"
+  },
+  {
+   "id": "suit-honest",
+   "file": "suit-honest.webp",
+   "width": 128,
+   "height": 128,
+   "bytes": 4306,
+   "status": "real",
+   "what": "Suit icon, Honest"
+  },
+  {
+   "id": "suit-devoted",
+   "file": "suit-devoted.webp",
+   "width": 128,
+   "height": 128,
+   "bytes": 5136,
+   "status": "real",
+   "what": "Suit icon, Devoted"
+  },
+  {
+   "id": "suit-cruel",
+   "file": "suit-cruel.webp",
+   "width": 128,
+   "height": 128,
+   "bytes": 3910,
+   "status": "real",
+   "what": "Suit icon, Cruel"
+  },
+  {
+   "id": "job-handsome",
+   "file": "job-handsome.webp",
+   "width": 128,
+   "height": 84,
+   "bytes": 2498,
+   "status": "real",
+   "what": "Job icon, Handsome"
+  },
+  {
+   "id": "job-honest",
+   "file": "job-honest.webp",
+   "width": 91,
+   "height": 128,
+   "bytes": 3558,
+   "status": "real",
+   "what": "Job icon, Honest"
+  },
+  {
+   "id": "job-devoted",
+   "file": "job-devoted.webp",
+   "width": 128,
+   "height": 116,
+   "bytes": 5142,
+   "status": "real",
+   "what": "Job icon, Devoted"
+  },
+  {
+   "id": "job-cruel",
+   "file": "job-cruel.webp",
+   "width": 125,
+   "height": 128,
+   "bytes": 6192,
+   "status": "real",
+   "what": "Job icon, Cruel"
+  },
+  {
+   "id": "top-hat",
+   "file": "top-hat.webp",
+   "width": 128,
+   "height": 128,
+   "bytes": 2920,
+   "status": "real",
+   "what": "Top hat mark of a named man (faces and lists of men only)"
+  },
+  {
+   "id": "hero-wide",
+   "file": "hero-wide.webp",
+   "width": 1600,
+   "height": 659,
+   "bytes": 154478,
+   "status": "real",
+   "what": "Wide landing-page hero with the title (also the share image)"
+  },
+  {
+   "id": "key-art-main",
+   "file": "key-art-main.webp",
+   "width": 1000,
+   "height": 635,
+   "bytes": 86422,
+   "status": "real",
+   "what": "Whole cover with the title (narrow-screen hero)"
+  },
+  {
+   "id": "favicon",
+   "file": "favicon.png",
+   "width": 64,
+   "height": 64,
+   "bytes": 6686,
+   "status": "real",
+   "what": "Favicon: the Devoted rose"
+  }
+ ]
+}
