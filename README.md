@@ -17,7 +17,7 @@ There are two ways to play:
 - A card you have proved (you have seen the other three of its number) turns up when you click it, or by itself if you ask for that on the setup page.
 - How far you are in the story is saved in your browser. So is a local stats screen, with CSV and JSON export. Those records stay in your browser. The live site sends Google Analytics an anonymous summary of each game (which mode or mission, whether it was finished and won, the score, which try it was and how long it took), only if you accept the cookie banner, and never a name, a card or a deal. None of this loads on localhost.
 - A "Watch the bot" button, if you would like to see a game played.
-- The printed rule book, as a PDF, in [`rules/`](rules/pride-and-prejudice-rule-book-v7.pdf), and a short How to play on the page.
+- The printed rule book, as a PDF, in [`rules/`](rules/pride-and-prejudice-rule-book-v8.pdf), and a short How to play on the page.
 - A built-in "report a problem" button (also Ctrl+Shift+B) that saves a JSON snapshot of what you can see, for bug reports.
 
 ## Run it locally
@@ -83,3 +83,7 @@ The engine never touches the page, so the same code runs in the browser and in t
 Game design: Dean Morris, Wombat Game Factory. Prototype art.
 
 Based on Jane Austen's *Pride and Prejudice* (1813).
+
+## Copyright
+
+© 2026 Dean Morris. All rights reserved. See [LICENSE](LICENSE.md).

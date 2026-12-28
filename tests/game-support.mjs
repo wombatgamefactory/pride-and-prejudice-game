@@ -54,7 +54,7 @@ export const SWEEP = {
   internalDocs: ['design-notes', 'human-play', 'make-mission-cards', 'whatever-remains-engine'],
   oldTitles: ['Whatever Remains'],
   retiredWords: [{ word: '\\bgossip\\b' }],
-  extraSizeAllow: ['rules/pride-and-prejudice-rule-book-v7.pdf'],
+  extraSizeAllow: ['rules/pride-and-prejudice-rule-book-v8.pdf'],
   plants: [
     { name: 'an internal paper name', rule: 'internal-doc', ...append('README.md', 'see the design-notes') },
     { name: 'the old title', rule: 'old-title', ...append('README.md', 'Formerly Whatever Remains.') },
